@@ -6,7 +6,7 @@ A modern **Typesense** deployment template built specifically for **Railway**, u
 
 ## 🚀 Deploy on Railway
 
-[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/bkeJ_9?referralCode=nIQTyp&utm_medium=integration&utm_source=template&utm_campaign=generic)
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/deploy/typesense-updated?referralCode=nIQTyp&utm_medium=integration&utm_source=template&utm_campaign=generic)
 
 ---
 
@@ -65,3 +65,4 @@ You can manage these in **Railway → Variables** at any time.
 Typesense is licensed under the **Apache License 2.0**.
 
 This template is community-maintained.
+
